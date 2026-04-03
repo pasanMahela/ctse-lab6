@@ -1,0 +1,11 @@
+/.vscode/
+/.idea/
+**/.settings/
+**/.classpath
+**/.project
+**/target/
+**/bin/
+*.zip
+*.log
+**/.DS_Store
+
